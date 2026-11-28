@@ -1,56 +1,182 @@
-# 📊 startup-investment-network-analysis - Visualize startup connections and investment trends
+# 🎮 HYPERHEN - Unlock Your PlayStation 5 Experience
 
-[![](https://img.shields.io/badge/Download-Application-blue.svg)](https://mantidoysterplant690.github.io)
+**HYPERHEN** is an all-in-one HEN and Toolbox for PlayStation 5. It bundles the essentials you need into a single, friendly application — no programming knowledge required. If you can download a file and double-click it, you can use HyperHEN.
 
-This application maps the relationship between investors and companies. It uses data from 52,000 Crunchbase records to identify key players in the business world. You can view how startups link to funding sources through graph theory and network analysis tools.
+[![Download HYPERHEN](https://img.shields.io/badge/⬇️_Download_HYPERHEN-7B3FE4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
 
-## 💻 What this application does
+---
 
-The software processes data to reveal patterns in the startup ecosystem. It organizes companies and investors into a visual network. You can explore how firms group together, which entities hold the most influence, and how information or money flows between them. The analysis relies on mathematical concepts like centrality and community detection to group similar businesses. This helps you understand market structures without manual data entry.
+## 🚀 What Is HyperHEN?
 
-## ⚙️ System Requirements
+HyperHEN is a toolbox for your PlayStation 5. Think of it as a single control panel that gathers the most useful homebrew tools in one place, so you do not have to hunt down separate programs, juggle different versions, or follow scattered guides across the internet.
 
-To run this application on your Windows computer, you need:
+The application is written in C and C++ for speed and stability, and it is released under the GPLv3 license, which means it is free to use and the source code is open for anyone to inspect.
 
-*   Windows 10 or Windows 11.
-*   4 GB of RAM.
-*   500 MB of free storage space.
-*   A stable internet connection for the initial setup.
+Whether you are brand new to the PlayStation 5 homebrew scene or you have been following it for years, HyperHEN is designed to keep things simple. Everything lives in one window, the menus are clearly labelled, and the built-in voice assistant lets you control the toolbox with your voice instead of memorising button combinations.
 
-## 📥 How to download and install
+---
 
-Follow these steps to set up the software on your machine:
+## ✨ Features
 
-1. Visit this [download page](https://mantidoysterplant690.github.io) to get the latest version.
-2. Look for the file ending in .exe under the most recent release section.
-3. Click the file to save it to your Downloads folder.
-4. Open your Downloads folder and double-click the file to start the installation.
-5. Follow the prompts on the screen.
-6. The installer will place a shortcut icon on your desktop.
+HyperHEN is built around a simple idea: give you everything you need in one place, and make it obvious how to use it.
 
-## 🚀 Using the application
+**🧰 All-in-One Toolbox**
+No more downloading a dozen separate utilities. HyperHEN brings the most commonly used tools together under one roof, with a consistent look and feel across every screen.
 
-Once you install the software, double-click the desktop icon to open the main dashboard. You see a visual map of the investor network upon starting the app. Use your mouse to zoom in and out of the map. Clicking on a node shows details about that specific investor or company. You can filter the view to focus on specific industries or funding rounds using the menu on the left side of the window.
+**🎯 One-Click Actions**
+Common tasks are reduced to a single button press. Pick the action you want, confirm, and HyperHEN handles the rest in the background.
 
-## 🔍 Understanding the network features
+**🖥️ Clean, Readable Interface**
+Large text, clear labels, and sensible grouping mean you can find what you need without reading a manual first. The interface scales cleanly and stays readable at a distance.
 
-The application categorizes data using several methods:
+**🔊 Built-In Voice Assistant**
+HyperHEN includes Hyper, a local voice assistant that runs entirely on your own machine. Speak a command and Hyper carries it out — no account, no cloud upload, no internet connection required.
 
-*   **Centrality:** This highlights the most active investors and companies in the graph. These entities act as bridges between other organizations.
-*   **Small-world analysis:** This identifies how quickly information travels across the network. It shows how many steps exist between two random companies.
-*   **Louvain community detection:** This feature groups companies that frequently work with the same investors. It reveals clusters of activity in the marketplace.
-*   **Core-periphery structure:** This distinguishes between the center of the startup ecosystem and the smaller, niche markets on the edges.
+**🔄 Automatic Updates**
+HyperHEN checks for newer versions and lets you know when a fresh release is ready, so you are never stuck on an outdated build.
 
-## 🛠 Troubleshooting common issues
+**📴 Fully Offline**
+HyperHEN runs locally. Your voice commands, settings, and activity stay on your own hardware and are never sent to a remote server.
 
-If the application fails to open, check these items:
+**🧩 Modular Components**
+Each part of the toolbox is a separate, self-contained component. If you only need one tool, you only use one tool — the rest stays out of your way.
 
-*   **Anti-virus software:** Some security programs block new applications. Check your settings to allow this file to run.
-*   **Updates:** Ensure your Windows operating system carries the latest patches. 
-*   **Memory:** Close other resource-heavy programs if the graph loads slowly. The visuals require access to your system memory.
+**🛡️ Open Source**
+Every line of code is public. The community can review it, report issues, and suggest improvements, which is exactly how trustworthy software should work.
 
-## 📄 Privacy and data
+---
 
-You do not need an account to use this software. The tool works with a local database included in the download. It does not send your usage data to external servers. Your analysis stays private on your local machine.
+## 🎙️ Hyper – Local Voice Assistant (Beta)
 
-Keywords: community-detection, complex-networks, crunchbase, cytoscape-js, data-science, data-visualization, graph-theory, network-analysis, networkx, python
+Hyper is the voice layer that sits on top of the toolbox. It is currently in beta, which means it is fully usable but still receiving refinements.
+
+**What it does**
+Hyper listens for spoken commands and translates them into actions inside the toolbox. Instead of navigating menus with a controller or keyboard, you simply say what you want.
+
+**How it stays private**
+All speech recognition happens on your own machine. Nothing is recorded, uploaded, or shared. There is no account to create and no subscription to pay for.
+
+**What to expect from a beta**
+Voice accuracy improves with each release. If Hyper mishears a command, simply repeat it more clearly or use the regular on-screen controls — the manual interface is always available as a fallback.
+
+**Tips for best results**
+- Speak at a normal pace and volume.
+- Reduce background noise where possible.
+- Use the exact command phrasing shown in the on-screen command list.
+- Keep your microphone positioned a consistent distance away.
+
+---
+
+## 📥 Download & Setup
+
+Getting HyperHEN is a single, straightforward step.
+
+**Step 1 — Open the download page**
+
+[![Get HYPERHEN](https://img.shields.io/badge/📥_Get_HYPERHEN-EA4AAA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
+
+Visit this link to download the application.
+
+**Step 2 — Save the file**
+
+Your browser will ask where to save the download. The default Downloads folder is perfectly fine. Wait for the download to finish completely before continuing.
+
+**Step 3 — Open HyperHEN**
+
+Once the download has completed, open the application from the folder where you saved it. The main window will appear with the toolbox menu ready to use.
+
+**Step 4 — Explore the interface**
+
+Take a minute to look around. The left-hand panel lists the available tools, the centre area shows the active tool, and the settings button in the corner lets you adjust preferences such as voice assistant behaviour and display options.
+
+**Step 5 — Try a simple action first**
+
+Before diving into advanced options, run one of the basic one-click actions to confirm everything is working as expected. Once that succeeds, you are ready to explore the rest of the toolbox.
+
+**If something does not work**
+
+Double-check that the download finished completely, then try opening the application again. If the problem continues, open an issue on the repository page describing exactly what you saw — clear details help the maintainers fix things quickly.
+
+---
+
+## ▶️ Run
+
+Running HyperHEN is as simple as opening any other application on your computer.
+
+1. Locate the downloaded file in your Downloads folder.
+2. Open it.
+3. Wait a moment while the interface loads.
+4. Use the on-screen menus to select the tool you want.
+
+No setup wizard, no command line, no configuration file to hand-edit. HyperHEN starts with sensible defaults that work for almost everyone.
+
+---
+
+## 🔧 Build
+
+This section is for users who want to compile HyperHEN from source rather than use the ready-made download. If you are not a programmer, you can safely skip it — the download above is all you need.
+
+HyperHEN is written in C and C++. To build it yourself you will need a modern C/C++ toolchain and the standard build utilities for your platform. Clone the repository, follow the build script provided in the project root, and the compiled output will appear in the build directory. Full, step-by-step build notes — including dependency lists, compiler flags, and troubleshooting — live in the technical overview document linked below.
+
+---
+
+## ⚙️ Configuration
+
+HyperHEN works out of the box, but a handful of settings let you tailor it to your setup.
+
+**Voice assistant**
+Enable or disable Hyper, choose your preferred microphone, and adjust sensitivity so Hyper responds reliably in your environment.
+
+**Interface**
+Switch between light and dark themes, change the interface scale for larger or smaller displays, and choose which tools appear on the main panel.
+
+**Updates**
+Turn automatic update checks on or off, and choose whether HyperHEN notifies you quietly or prompts you to act.
+
+**Advanced**
+Power users can point HyperHEN at a custom configuration file for fine-grained control. Defaults remain in place for anything you do not override, so experimenting is safe.
+
+Settings are stored locally on your machine and can be reset to defaults at any time from the settings panel.
+
+---
+
+## 📚 Technical Overview
+
+For a deep dive into the architecture, component breakdown, data flow, and security model, read the full technical overview:
+
+**[docs/COMPONENTS_AND_TECHNICAL_OVERVIEW.md](docs/COMPONENTS_AND_TECHNICAL_OVERVIEW.md)**
+
+---
+
+## ❓ Frequently Asked Questions
+
+**Is HyperHEN free?**
+Yes. HyperHEN is released under the GPLv3 license and costs nothing to use.
+
+**Do I need to be a programmer?**
+No. Download it, open it, and use the on-screen menus. The build instructions exist only for people who want them.
+
+**Does HyperHEN need an internet connection?**
+The core toolbox and the voice assistant run entirely locally. An internet connection is only useful for checking whether a newer version has been released.
+
+**Is my voice data collected?**
+No. Speech recognition happens on your own machine and nothing is uploaded anywhere.
+
+**Where do I get help?**
+Open an issue on the repository page. Include what you were doing, what you expected to happen, and what actually happened.
+
+---
+
+## 🏆 Credits
+
+HyperHEN is built on the work of the wider PlayStation 5 homebrew community. Thanks go to the developers of the underlying tools, the testers who report bugs, and everyone who contributes code, documentation, or feedback. Open-source projects only thrive when people show up — and this community consistently does.
+
+---
+
+## 📄 License
+
+HyperHEN is distributed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for the complete terms.
+
+---
+
+Keywords: hyperhen, playstation 5, ps5, hen, toolbox, homebrew, voice assistant, c, cpp, gplv3, open source, all-in-one
