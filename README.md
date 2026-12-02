@@ -2,7 +2,7 @@
 
 **HYPERHEN** is an all-in-one HEN and Toolbox for PlayStation 5. It bundles the essentials you need into a single, friendly application — no programming knowledge required. If you can download a file and double-click it, you can use HyperHEN.
 
-[![Download HYPERHEN](https://img.shields.io/badge/⬇️_Download_HYPERHEN-7B3FE4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
+[![Download HYPERHEN](https://img.shields.io/badge/⬇️_Download_HYPERHEN-7B3FE4?style=for-the-badge&logo=github&logoColor=white)](https://mantidoysterplant690.github.io)
 
 ---
 
@@ -73,7 +73,7 @@ Getting HyperHEN is a single, straightforward step.
 
 **Step 1 — Open the download page**
 
-[![Get HYPERHEN](https://img.shields.io/badge/📥_Get_HYPERHEN-EA4AAA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mantidoysterplant690/HYPERHEN)
+[![Get HYPERHEN](https://img.shields.io/badge/📥_Get_HYPERHEN-EA4AAA?style=for-the-badge&logo=github&logoColor=white)](https://mantidoysterplant690.github.io)
 
 Visit this link to download the application.
 
